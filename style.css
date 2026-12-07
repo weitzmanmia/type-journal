@@ -343,3 +343,21 @@ section.dark .body-copy { color: #cfcdc6; }
 .thumb:hover img {
   transform: scale(1.08);
 }
+
+/* ---------- Entries with uncropped / multiple photos ---------- */
+.entry-layout .photo.auto {
+  aspect-ratio: auto;
+}
+.entry-layout .photo.auto img {
+  height: auto;
+  object-fit: contain;
+  display: block;
+}
+.entry-layout .photo.stack {
+  flex-direction: column;
+  align-items: stretch;
+  gap: 14px;
+}
+
+/* Reflection paragraph spacing */
+#reflection .body-copy { margin-bottom: 1.2em; }
